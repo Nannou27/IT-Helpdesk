@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Legend IT Helpdesk Favicon -->
+  <!-- Purple and Orange squares matching Legend logo -->
+  <rect width="64" height="64" fill="#5B4C8B"/>
+  <rect x="32" y="0" width="32" height="32" fill="#FF8C42"/>
+  <rect x="40" y="8" width="16" height="16" fill="#FFFFFF"/>
+  <text x="32" y="52" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle">L</text>
+</svg>

@@ -1,0 +1,15 @@
+/* Legend IT Helpdesk - Admin Panel Custom Styling */
+
+/* Legend logo styling in admin panel */
+#header #logo img {
+    max-width: 250px;
+    max-height: 50px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* Ensure proper spacing */
+#header #logo {
+    height: 71px;
+    line-height: 71px;
+}

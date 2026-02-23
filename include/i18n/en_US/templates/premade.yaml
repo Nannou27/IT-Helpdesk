@@ -1,0 +1,27 @@
+#
+# Canned response templates
+#
+---
+- isenabled: 1
+  title: IT Helpdesk Information (sample)
+  response: |
+    Legend IT Helpdesk is your support portal for all IT-related issues and requests.
+    Our team is dedicated to providing fast, reliable technical support to ensure
+    your productivity. Submit tickets for hardware, software, network issues, or
+    general IT assistance.
+  notes: |
+
+  attachments:
+    - name: IT-Helpdesk-Info.txt
+      type: text/plain
+      data: Canned Attachments Rock!
+
+- isenabled: 1
+  title: Sample (with variables)
+  response: |
+    Hi %{ticket.name.first},
+    <br>
+    <br>
+    Your ticket #%{ticket.number} created on %{ticket.create_date} is in
+    %{ticket.dept.name} department.
+  notes: |

@@ -1,0 +1,167 @@
+# Legend IT Helpdesk - Git Ignore File
+# Production-ready configuration for GitHub and AWS deployment
+
+# ====================
+# SECURITY - NEVER COMMIT
+# ====================
+
+# Environment configuration (contains secrets)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Configuration with credentials
+include/ost-config.php
+!include/ost-sampleconfig.php
+
+# Backup of production config
+include/ost-config.php.production-backup
+include/ost-config.php.local
+include/ost-config.php.bak
+
+# ====================
+# RUNTIME FILES
+# ====================
+
+# Uploaded attachments (production data)
+include/files/*
+!include/files/.gitkeep
+
+# Compiled/cached files
+*.mo
+*.cache
+
+# Session files
+/var/sessions/*
+/tmp/*
+
+# Logs
+*.log
+logs/
+*.error
+
+# PDF temporary directory
+include/mpdf/vendor/mpdf/mpdf/tmp/*
+!include/mpdf/vendor/mpdf/mpdf/tmp/.gitkeep
+
+# ====================
+# macOS
+# ====================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ====================
+# Windows
+# ====================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ====================
+# Linux
+# ====================
+*~
+.directory
+
+# ====================
+# IDE / Editors
+# ====================
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PHPStorm / IntelliJ
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ====================
+# Temporary Files
+# ====================
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*~
+
+# ====================
+# Database
+# ====================
+*.sql
+*.sqlite
+*.db
+!setup/inc/streams/core/*.sql
+!include/upgrader/streams/core/*.sql
+
+# ====================
+# Vendor / Dependencies  
+# ====================
+# Note: We keep vendor folders as they're part of the app
+# If using Composer for PHP dependencies, uncomment:
+# /vendor/
+# composer.lock
+
+# Node modules (if any)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ====================
+# Build / Distribution
+# ====================
+dist/
+build/
+*.zip
+*.tar.gz
+*.tgz
+
+# ====================
+# Testing
+# ====================
+/setup/test/
+
+# ====================
+# Documentation Exports
+# ====================
+# Keep .md source files, ignore exports
+*.pdf
+*.docx
+# Exception: keep docs folder exports
+!docs/*.pdf
+!docs/*.docx
+
+# ====================
+# Custom Exclusions
+# ====================
+
+# Local development overrides
+*.local.*
+local.config.php
+
+# Backup files
+*.backup.*
+
+# Screenshot exports (development only)
+screenshots/
+*.png.screenshot
+
+# ====================
+# Keep These Files (Exceptions)
+# ====================
+!.gitignore
+!.htaccess
+!README.md
+!LICENSE.txt
